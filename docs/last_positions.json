@@ -1,114 +1,114 @@
 {
   "sun": {
-    "lon": 250.19802925020556,
+    "lon": 250.20225346881298,
     "sign": 8,
     "deg": 10,
-    "min": 11,
+    "min": 12,
     "retrograde": false
   },
   "moon": {
-    "lon": 174.13107230093803,
+    "lon": 174.18585957658146,
     "sign": 5,
     "deg": 24,
-    "min": 7,
+    "min": 11,
     "retrograde": false
   },
   "mercury": {
-    "lon": 234.0725302444877,
+    "lon": 234.07866193780356,
     "sign": 7,
     "deg": 24,
     "min": 4,
     "retrograde": false
   },
   "venus": {
-    "lon": 208.79846545652146,
+    "lon": 208.80093448622435,
     "sign": 6,
     "deg": 28,
-    "min": 47,
+    "min": 48,
     "retrograde": false
   },
   "mars": {
-    "lon": 152.44339658047767,
+    "lon": 152.4449089744228,
     "sign": 5,
     "deg": 2,
     "min": 26,
     "retrograde": false
   },
   "jupiter": {
-    "lon": 146.83978638748138,
+    "lon": 146.83992998754292,
     "sign": 4,
     "deg": 26,
     "min": 50,
     "retrograde": false
   },
   "saturn": {
-    "lon": 7.9985163674181035,
+    "lon": 7.998451225982157,
     "sign": 0,
     "deg": 7,
     "min": 59,
     "retrograde": true
   },
   "uranus": {
-    "lon": 63.40561219620733,
+    "lon": 63.40543851080635,
     "sign": 2,
     "deg": 3,
     "min": 24,
     "retrograde": true
   },
   "neptune": {
-    "lon": 1.644840721488701,
+    "lon": 1.644815462422133,
     "sign": 0,
     "deg": 1,
     "min": 38,
     "retrograde": true
   },
   "pluto": {
-    "lon": 303.5872124649528,
+    "lon": 303.58730041360474,
     "sign": 10,
     "deg": 3,
     "min": 35,
     "retrograde": false
   },
   "mean_north_lunar_node": {
-    "lon": 324.4116957462354,
+    "lon": 324.41147502646805,
     "sign": 10,
     "deg": 24,
     "min": 24,
     "retrograde": true
   },
   "mean_south_lunar_node": {
-    "lon": 144.4116957462354,
+    "lon": 144.41147502646805,
     "sign": 4,
     "deg": 24,
     "min": 24,
     "retrograde": true
   },
   "ascendant": {
-    "lon": 216.20780299188755,
+    "lon": 217.3918541047434,
     "sign": 7,
-    "deg": 6,
-    "min": 12,
+    "deg": 7,
+    "min": 23,
     "retrograde": false
   },
   "medium_coeli": {
-    "lon": 133.1062789760466,
+    "lon": 134.61079800527665,
     "sign": 4,
-    "deg": 13,
-    "min": 6,
+    "deg": 14,
+    "min": 36,
     "retrograde": false
   },
   "descendant": {
-    "lon": 36.20780299188755,
+    "lon": 37.3918541047434,
     "sign": 1,
-    "deg": 6,
-    "min": 12,
+    "deg": 7,
+    "min": 23,
     "retrograde": false
   },
   "imum_coeli": {
-    "lon": 313.1062789760466,
+    "lon": 314.61079800527665,
     "sign": 10,
-    "deg": 13,
-    "min": 6,
+    "deg": 14,
+    "min": 36,
     "retrograde": false
   }
 }

@@ -387,8 +387,8 @@ def render(positions, config):
     # -- rows: one chronological list. Lunations and planetary events appear
     #    as they come; of the Moon's own aspects only two are kept - the next
     #    one to any planet, and the next one to a traditional planet (often the
-    #    same event) - and Moon ingresses and other Sun-Moon aspects are dropped
-    #    as noise. A Sun-Moon conjunction or opposition is already a lunation
+    #    same event) - plus the Moon's next ingress. Its later ingresses and
+    #    other Sun-Moon aspects are dropped as noise. A Sun-Moon conjunction or opposition is already a lunation
     #    row, so when that is the next traditional aspect it needs no row of its own.
     TRADITIONAL = {'sun', 'mercury', 'venus', 'mars', 'jupiter', 'saturn'}
 
@@ -406,7 +406,9 @@ def render(positions, config):
     next_trad = next((e for e in events if moon_partner(e) in TRADITIONAL), None)
     if next_trad and moon_partner(next_trad) == 'sun' and next_trad['angle'] in (0, 180):
         next_trad = None
-    keep = [e for e in (next_moon, next_trad) if e]
+    next_ingress = next((e for e in events
+                         if e['kind'] == 'ingress' and e['body'] == 'moon'), None)
+    keep = [e for e in (next_moon, next_trad, next_ingress) if e]
     rows = [e for e in events if any(e is k for k in keep) or not is_noise(e)]
 
     y = header_y + 40

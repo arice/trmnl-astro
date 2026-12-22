@@ -238,3 +238,10 @@ Gotchas only. Non-obvious constraints and mistakes worth not repeating.
   that saves the rendered files, `reset --hard origin/main`, copies them back, commits and
   retries. Avoid `pull --rebase` (PNG conflicts) and `reset --soft` (silently reverts code
   committed since the dispatch).
+
+- **"Private Plugin not found" (404) from the TRMNL webhook means `PLUGIN_UUID` is no longer
+  valid; it is not a code bug.** On 2026-12-21 TRMNL had a security breach and rotated exposed
+  webhook URLs, so every run failed (and emailed) until the secret was updated. Store only
+  the UUID from the plugin's Webhook URL in the `PLUGIN_UUID` secret; saving the full URL gives a 404
+  with an HTML body instead. Signpost: when an external service starts rejecting us with no change on our side, check its status page and the
+  account owner's email before guessing. Charts still commit, so Pages looks healthy throughout.
